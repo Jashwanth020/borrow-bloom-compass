@@ -6,7 +6,7 @@ import { lovable } from "@/integrations/lovable";
 import { Landmark, Loader2 } from "lucide-react";
 
 export const Route = createFileRoute("/auth")({
-  head: () => ({ meta: [{ title: "Login or Sign up | LoanBridge" }] }),
+  head: () => ({ meta: [{ title: "Login or Sign up | Raviteja Associates" }] }),
   component: AuthPage,
 });
 
@@ -63,7 +63,7 @@ function AuthPage() {
         <div className="flex items-center gap-2">
           <span className="grid h-10 w-10 place-items-center rounded-lg bg-primary text-primary-foreground"><Landmark className="h-5 w-5" /></span>
           <div>
-            <div className="font-display text-lg font-bold text-navy">LoanBridge</div>
+            <div className="font-display text-lg font-bold text-navy">Raviteja Associates</div>
             <div className="text-xs text-muted-foreground">Track applications & manage loans</div>
           </div>
         </div>
