@@ -42,7 +42,7 @@ function AdminDashboard() {
   const categories = useMemo(() => Array.from(new Set(rows.map((r) => r.loan_category))), [rows]);
 
   async function updateStatus(id: string, status: string, notes?: string) {
-    const { error } = await supabase.from("loan_applications").update({ status, admin_notes: notes }).eq("id", id);
+    const { error } = await supabase.from("loan_applications").update({ status: status as any, admin_notes: notes }).eq("id", id);
     if (error) { toast.error(error.message); return; }
     toast.success("Updated");
     setRows((rs) => rs.map((r) => r.id === id ? { ...r, status, admin_notes: notes ?? r.admin_notes } : r));
