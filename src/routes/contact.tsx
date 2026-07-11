@@ -51,7 +51,7 @@ function ContactPage() {
           <ul className="mt-4 space-y-4 text-sm">
             <li className="flex gap-3"><MapPin className="h-5 w-5 text-primary" /><span>4th Floor, Prestige Meridian<br />MG Road, Bengaluru 560001</span></li>
             <li className="flex gap-3"><Phone className="h-5 w-5 text-primary" /> +91 80 4567 8900</li>
-            <li className="flex gap-3"><Mail className="h-5 w-5 text-primary" /> hello@loanbridge.in</li>
+            <li className="flex gap-3"><Mail className="h-5 w-5 text-primary" /> hello@ravitejaassociates.in</li>
           </ul>
           <div className="mt-6 rounded-lg bg-surface p-4 text-sm text-muted-foreground">
             Business hours: Mon–Sat, 10:00 AM – 7:00 PM IST

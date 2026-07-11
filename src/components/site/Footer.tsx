@@ -36,7 +36,7 @@ export function Footer() {
             <ul className="mt-3 space-y-2 text-sm text-white/70">
               <li className="flex items-start gap-2"><MapPin className="h-4 w-4 mt-0.5" /> 4th Floor, Prestige Meridian, MG Road, Bengaluru 560001</li>
               <li className="flex items-center gap-2"><Phone className="h-4 w-4" /> +91 80 4567 8900</li>
-              <li className="flex items-center gap-2"><Mail className="h-4 w-4" /> hello@loanbridge.in</li>
+              <li className="flex items-center gap-2"><Mail className="h-4 w-4" /> hello@ravitejaassociates.in</li>
             </ul>
             <div className="mt-4 flex gap-3 text-white/70">
               <a href="#" aria-label="Facebook"><Facebook className="h-4 w-4 hover:text-white" /></a>
