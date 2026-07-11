@@ -4,9 +4,9 @@ import { Landmark, HeartHandshake, ShieldCheck, Target } from "lucide-react";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About Raviteja Associates — India's Trusted Loan Consultancy" },
-      { name: "description", content: "Raviteja Associates connects borrowers with 20+ RBI-registered banks and NBFCs across five loan categories." },
-      { property: "og:title", content: "About Raviteja Associates" },
+      { title: "About LoanBridge — India's Trusted Loan Consultancy" },
+      { name: "description", content: "LoanBridge connects borrowers with 20+ RBI-registered banks and NBFCs across five loan categories." },
+      { property: "og:title", content: "About LoanBridge" },
       { property: "og:description", content: "India's trusted loan consultancy connecting borrowers with 20+ banks and NBFCs." },
     ],
   }),
@@ -19,7 +19,7 @@ function About() {
       <div className="max-w-2xl">
         <div className="inline-flex items-center gap-2 rounded-full bg-primary/10 px-3 py-1 text-xs font-medium text-primary"><Landmark className="h-3.5 w-3.5" /> Est. 2019</div>
         <h1 className="mt-4 font-display text-4xl font-bold text-navy">A consultancy built on trust and transparency.</h1>
-        <p className="mt-4 text-muted-foreground">Raviteja Associates started with a simple goal: help Indians access the right loan without the paperwork nightmare. Today, we work with 20+ RBI-registered banks and NBFCs to help thousands of borrowers every year — from first-time homebuyers to growing MSMEs.</p>
+        <p className="mt-4 text-muted-foreground">LoanBridge started with a simple goal: help Indians access the right loan without the paperwork nightmare. Today, we work with 20+ RBI-registered banks and NBFCs to help thousands of borrowers every year — from first-time homebuyers to growing MSMEs.</p>
       </div>
       <div className="mt-12 grid gap-6 sm:grid-cols-3">
         <Card icon={Target} title="Our mission" text="Match every borrower with the best-fit lender — quickly, transparently, and without hidden fees." />

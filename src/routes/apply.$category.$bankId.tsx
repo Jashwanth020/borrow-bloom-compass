@@ -14,7 +14,7 @@ export const Route = createFileRoute("/apply/$category/$bankId")({
     return { category, bank };
   },
   head: ({ loaderData }) => ({
-    meta: [{ title: `Apply for ${loaderData?.category.title} — ${loaderData?.bank.name} | Raviteja Associates` }],
+    meta: [{ title: `Apply for ${loaderData?.category.title} — ${loaderData?.bank.name} | LoanBridge` }],
   }),
   component: ApplyPage,
 });
@@ -192,7 +192,7 @@ function ApplyPage() {
             <button disabled={submitting} type="submit" className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground hover:bg-primary-hover disabled:opacity-60 sm:w-auto">
               {submitting ? <><Loader2 className="h-4 w-4 animate-spin" /> Submitting…</> : "Submit application"}
             </button>
-            <p className="mt-3 text-xs text-muted-foreground">By submitting, you consent to Raviteja Associates and the selected lender contacting you to process this application.</p>
+            <p className="mt-3 text-xs text-muted-foreground">By submitting, you consent to LoanBridge and the selected lender contacting you to process this application.</p>
           </div>
         </form>
       </div>

@@ -51,9 +51,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Raviteja Associates — Compare & Apply for Loans from Top Indian Banks" },
+      { title: "LoanBridge — Compare & Apply for Loans from Top Indian Banks" },
       { name: "description", content: "Compare home, car, personal, education and business loans from SBI, HDFC, ICICI, Axis, Bajaj Finserv and more. Apply online in minutes." },
-      { property: "og:title", content: "Raviteja Associates — Find the Right Loan for Your Needs" },
+      { property: "og:title", content: "LoanBridge — Find the Right Loan for Your Needs" },
       { property: "og:description", content: "Trusted loan consultancy: compare interest rates, calculate EMI, and apply online with document upload." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

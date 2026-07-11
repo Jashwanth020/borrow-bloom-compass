@@ -5,7 +5,7 @@ import { toast } from "sonner";
 import { Loader2, Download, ShieldAlert } from "lucide-react";
 
 export const Route = createFileRoute("/admin")({
-  head: () => ({ meta: [{ title: "Admin — Applications | Raviteja Associates" }, { name: "robots", content: "noindex" }] }),
+  head: () => ({ meta: [{ title: "Admin — Applications | LoanBridge" }, { name: "robots", content: "noindex" }] }),
   component: AdminDashboard,
 });
 

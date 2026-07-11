@@ -3,7 +3,7 @@ import { CheckCircle2, Copy } from "lucide-react";
 import { toast } from "sonner";
 
 export const Route = createFileRoute("/application-success/$ref")({
-  head: () => ({ meta: [{ title: "Application submitted | Raviteja Associates" }, { name: "robots", content: "noindex" }] }),
+  head: () => ({ meta: [{ title: "Application submitted | LoanBridge" }, { name: "robots", content: "noindex" }] }),
   component: SuccessPage,
 });
 

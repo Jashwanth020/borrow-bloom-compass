@@ -7,9 +7,9 @@ import { Mail, Phone, MapPin, Loader2 } from "lucide-react";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact Raviteja Associates — Talk to a Loan Advisor" },
+      { title: "Contact LoanBridge — Talk to a Loan Advisor" },
       { name: "description", content: "Talk to our loan advisors. We answer within one business day." },
-      { property: "og:title", content: "Contact Raviteja Associates" },
+      { property: "og:title", content: "Contact LoanBridge" },
       { property: "og:description", content: "Talk to our loan advisors. We answer within one business day." },
     ],
   }),

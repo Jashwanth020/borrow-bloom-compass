@@ -52,7 +52,7 @@ export function Header() {
             <Landmark className="h-5 w-5" />
           </span>
           <div className="leading-tight">
-            <div className="font-display text-lg font-bold text-navy">Raviteja Associates</div>
+            <div className="font-display text-lg font-bold text-navy">LoanBridge</div>
             <div className="text-[10px] uppercase tracking-widest text-muted-foreground">Consultancy</div>
           </div>
         </Link>
