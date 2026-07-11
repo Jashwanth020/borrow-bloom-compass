@@ -14,16 +14,136 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      loan_applications: {
+        Row: {
+          address: string | null
+          admin_notes: string | null
+          bank_id: string
+          bank_name: string
+          created_at: string
+          date_of_birth: string | null
+          documents: Json
+          email: string
+          employment_type: string | null
+          full_name: string
+          id: string
+          loan_amount: number
+          loan_category: string
+          loan_purpose: string | null
+          monthly_income: number | null
+          phone: string
+          reference_number: string
+          status: Database["public"]["Enums"]["application_status"]
+          updated_at: string
+          user_id: string | null
+        }
+        Insert: {
+          address?: string | null
+          admin_notes?: string | null
+          bank_id: string
+          bank_name: string
+          created_at?: string
+          date_of_birth?: string | null
+          documents?: Json
+          email: string
+          employment_type?: string | null
+          full_name: string
+          id?: string
+          loan_amount: number
+          loan_category: string
+          loan_purpose?: string | null
+          monthly_income?: number | null
+          phone: string
+          reference_number?: string
+          status?: Database["public"]["Enums"]["application_status"]
+          updated_at?: string
+          user_id?: string | null
+        }
+        Update: {
+          address?: string | null
+          admin_notes?: string | null
+          bank_id?: string
+          bank_name?: string
+          created_at?: string
+          date_of_birth?: string | null
+          documents?: Json
+          email?: string
+          employment_type?: string | null
+          full_name?: string
+          id?: string
+          loan_amount?: number
+          loan_category?: string
+          loan_purpose?: string | null
+          monthly_income?: number | null
+          phone?: string
+          reference_number?: string
+          status?: Database["public"]["Enums"]["application_status"]
+          updated_at?: string
+          user_id?: string | null
+        }
+        Relationships: []
+      }
+      profiles: {
+        Row: {
+          created_at: string
+          email: string | null
+          full_name: string | null
+          id: string
+          phone: string | null
+        }
+        Insert: {
+          created_at?: string
+          email?: string | null
+          full_name?: string | null
+          id: string
+          phone?: string | null
+        }
+        Update: {
+          created_at?: string
+          email?: string | null
+          full_name?: string | null
+          id?: string
+          phone?: string | null
+        }
+        Relationships: []
+      }
+      user_roles: {
+        Row: {
+          created_at: string
+          id: string
+          role: Database["public"]["Enums"]["app_role"]
+          user_id: string
+        }
+        Insert: {
+          created_at?: string
+          id?: string
+          role?: Database["public"]["Enums"]["app_role"]
+          user_id: string
+        }
+        Update: {
+          created_at?: string
+          id?: string
+          role?: Database["public"]["Enums"]["app_role"]
+          user_id?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
     }
     Functions: {
-      [_ in never]: never
+      has_role: {
+        Args: {
+          _role: Database["public"]["Enums"]["app_role"]
+          _user_id: string
+        }
+        Returns: boolean
+      }
     }
     Enums: {
-      [_ in never]: never
+      app_role: "admin" | "user"
+      application_status: "pending" | "under_review" | "approved" | "rejected"
     }
     CompositeTypes: {
       [_ in never]: never
@@ -150,6 +270,9 @@ export type CompositeTypes<
 
 export const Constants = {
   public: {
-    Enums: {},
+    Enums: {
+      app_role: ["admin", "user"],
+      application_status: ["pending", "under_review", "approved", "rejected"],
+    },
   },
 } as const
