@@ -9,38 +9,201 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as MyApplicationsRouteImport } from './routes/my-applications'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as AuthRouteImport } from './routes/auth'
+import { Route as AdminRouteImport } from './routes/admin'
+import { Route as AboutRouteImport } from './routes/about'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as LoansCategoryRouteImport } from './routes/loans.$category'
+import { Route as ApplicationSuccessRefRouteImport } from './routes/application-success.$ref'
+import { Route as ApplyCategoryBankIdRouteImport } from './routes/apply.$category.$bankId'
 
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MyApplicationsRoute = MyApplicationsRouteImport.update({
+  id: '/my-applications',
+  path: '/my-applications',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AuthRoute = AuthRouteImport.update({
+  id: '/auth',
+  path: '/auth',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminRoute = AdminRouteImport.update({
+  id: '/admin',
+  path: '/admin',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LoansCategoryRoute = LoansCategoryRouteImport.update({
+  id: '/loans/$category',
+  path: '/loans/$category',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApplicationSuccessRefRoute = ApplicationSuccessRefRouteImport.update({
+  id: '/application-success/$ref',
+  path: '/application-success/$ref',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApplyCategoryBankIdRoute = ApplyCategoryBankIdRouteImport.update({
+  id: '/apply/$category/$bankId',
+  path: '/apply/$category/$bankId',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/admin': typeof AdminRoute
+  '/auth': typeof AuthRoute
+  '/contact': typeof ContactRoute
+  '/my-applications': typeof MyApplicationsRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/application-success/$ref': typeof ApplicationSuccessRefRoute
+  '/loans/$category': typeof LoansCategoryRoute
+  '/apply/$category/$bankId': typeof ApplyCategoryBankIdRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/admin': typeof AdminRoute
+  '/auth': typeof AuthRoute
+  '/contact': typeof ContactRoute
+  '/my-applications': typeof MyApplicationsRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/application-success/$ref': typeof ApplicationSuccessRefRoute
+  '/loans/$category': typeof LoansCategoryRoute
+  '/apply/$category/$bankId': typeof ApplyCategoryBankIdRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/admin': typeof AdminRoute
+  '/auth': typeof AuthRoute
+  '/contact': typeof ContactRoute
+  '/my-applications': typeof MyApplicationsRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/application-success/$ref': typeof ApplicationSuccessRefRoute
+  '/loans/$category': typeof LoansCategoryRoute
+  '/apply/$category/$bankId': typeof ApplyCategoryBankIdRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/admin'
+    | '/auth'
+    | '/contact'
+    | '/my-applications'
+    | '/sitemap.xml'
+    | '/application-success/$ref'
+    | '/loans/$category'
+    | '/apply/$category/$bankId'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/about'
+    | '/admin'
+    | '/auth'
+    | '/contact'
+    | '/my-applications'
+    | '/sitemap.xml'
+    | '/application-success/$ref'
+    | '/loans/$category'
+    | '/apply/$category/$bankId'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/admin'
+    | '/auth'
+    | '/contact'
+    | '/my-applications'
+    | '/sitemap.xml'
+    | '/application-success/$ref'
+    | '/loans/$category'
+    | '/apply/$category/$bankId'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
+  AdminRoute: typeof AdminRoute
+  AuthRoute: typeof AuthRoute
+  ContactRoute: typeof ContactRoute
+  MyApplicationsRoute: typeof MyApplicationsRoute
+  SitemapDotxmlRoute: typeof SitemapDotxmlRoute
+  ApplicationSuccessRefRoute: typeof ApplicationSuccessRefRoute
+  LoansCategoryRoute: typeof LoansCategoryRoute
+  ApplyCategoryBankIdRoute: typeof ApplyCategoryBankIdRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/my-applications': {
+      id: '/my-applications'
+      path: '/my-applications'
+      fullPath: '/my-applications'
+      preLoaderRoute: typeof MyApplicationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/auth': {
+      id: '/auth'
+      path: '/auth'
+      fullPath: '/auth'
+      preLoaderRoute: typeof AuthRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin': {
+      id: '/admin'
+      path: '/admin'
+      fullPath: '/admin'
+      preLoaderRoute: typeof AdminRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/': {
       id: '/'
       path: '/'
@@ -48,22 +211,42 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/loans/$category': {
+      id: '/loans/$category'
+      path: '/loans/$category'
+      fullPath: '/loans/$category'
+      preLoaderRoute: typeof LoansCategoryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/application-success/$ref': {
+      id: '/application-success/$ref'
+      path: '/application-success/$ref'
+      fullPath: '/application-success/$ref'
+      preLoaderRoute: typeof ApplicationSuccessRefRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/apply/$category/$bankId': {
+      id: '/apply/$category/$bankId'
+      path: '/apply/$category/$bankId'
+      fullPath: '/apply/$category/$bankId'
+      preLoaderRoute: typeof ApplyCategoryBankIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
+  AdminRoute: AdminRoute,
+  AuthRoute: AuthRoute,
+  ContactRoute: ContactRoute,
+  MyApplicationsRoute: MyApplicationsRoute,
+  SitemapDotxmlRoute: SitemapDotxmlRoute,
+  ApplicationSuccessRefRoute: ApplicationSuccessRefRoute,
+  LoansCategoryRoute: LoansCategoryRoute,
+  ApplyCategoryBankIdRoute: ApplyCategoryBankIdRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
-
-import type { getRouter } from './router.tsx'
-import type { startInstance } from './start.ts'
-declare module '@tanstack/react-start' {
-  interface Register {
-    ssr: true
-    router: Awaited<ReturnType<typeof getRouter>>
-    config: Awaited<ReturnType<typeof startInstance.getOptions>>
-  }
-}
