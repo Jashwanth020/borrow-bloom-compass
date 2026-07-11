@@ -4,7 +4,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { Loader2, FileClock } from "lucide-react";
 
 export const Route = createFileRoute("/my-applications")({
-  head: () => ({ meta: [{ title: "My Applications | LoanBridge" }, { name: "robots", content: "noindex" }] }),
+  head: () => ({ meta: [{ title: "My Applications | Raviteja Associates" }, { name: "robots", content: "noindex" }] }),
   component: MyApps,
 });
 
