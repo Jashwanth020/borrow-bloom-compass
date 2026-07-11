@@ -77,7 +77,7 @@ function Landing() {
       <section className="bg-surface py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="mx-auto max-w-2xl text-center">
-            <h2 className="font-display text-3xl font-bold text-navy sm:text-4xl">Why LoanBridge</h2>
+            <h2 className="font-display text-3xl font-bold text-navy sm:text-4xl">Why Raviteja Associates</h2>
             <p className="mt-3 text-muted-foreground">A consultancy that puts your interests first — from comparison to disbursal.</p>
           </div>
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">

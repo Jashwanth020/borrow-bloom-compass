@@ -9,7 +9,7 @@ export function Footer() {
           <div>
             <div className="flex items-center gap-2">
               <span className="grid h-9 w-9 place-items-center rounded-lg bg-primary"><Landmark className="h-5 w-5" /></span>
-              <span className="font-display text-lg font-bold">LoanBridge</span>
+              <span className="font-display text-lg font-bold">Raviteja Associates</span>
             </div>
             <p className="mt-3 text-sm text-white/70">A trusted loan consultancy connecting you with India's top banks and NBFCs. Compare, apply, and get funded — all in one place.</p>
           </div>
@@ -47,7 +47,7 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-10 border-t border-white/10 pt-6 text-xs text-white/50 flex flex-col sm:flex-row justify-between gap-2">
-          <div>© {new Date().getFullYear()} LoanBridge Consultancy. All rights reserved.</div>
+          <div>© {new Date().getFullYear()} Raviteja Associates Consultancy. All rights reserved.</div>
           <div>Interest rates shown are indicative. Final rates depend on the lender's assessment.</div>
         </div>
       </div>

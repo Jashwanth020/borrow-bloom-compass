@@ -12,7 +12,7 @@ export const Route = createFileRoute("/loans/$category")({
   },
   head: ({ loaderData }) => ({
     meta: [
-      { title: `${loaderData?.category.title ?? "Loans"} — Compare Banks | LoanBridge` },
+      { title: `${loaderData?.category.title ?? "Loans"} — Compare Banks | Raviteja Associates` },
       { name: "description", content: loaderData?.category.description ?? "Compare loan offers from top Indian banks." },
     ],
   }),
