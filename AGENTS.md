@@ -8,3 +8,5 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+Use Supabase Auth sessions and Cloud row-level security for applicant and admin access; never rely on client-only checks for sensitive data.
